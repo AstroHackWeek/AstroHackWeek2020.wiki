@@ -1,4 +1,4 @@
-# Detailed Schedule for Astro Hack Week 2020 (Aug 29 - Sept 4)
+# Schedule for Astro Hack Week 2020 (Aug 29 - Sept 4)
 
 Here are more details about the schedule for Astro Hack Week. All times are in EDT. Please be aware that some details might still evolve until the start of the workshop.
 
