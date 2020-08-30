@@ -15,7 +15,7 @@ Conference starts daily at **10:00am EDT**.
 **Machine Learning, Bayesian Inference**: Joshua Speagle, Stephen Portillo, Dustin Lang, Kyle Boone
 
 ## Monday August 31 2020
-| Time   | Event                                             
+| Time (EDT)  | Event                                             
 | -------- | ------------------------------------------------- 
 | 10:00  | Welcome + Introduction                                                                                                                           
 | 11:00  | Visualization Tutorial: Data Visualization beyond the basics             
@@ -29,7 +29,7 @@ Conference starts daily at **10:00am EDT**.
 | 23:15  | Coffee Break                                            
 
 ## Tuesday September 1 2020
-| Time   | Event                                             
+| Time (EDT) | Event                                             
 | -------- | ------------------------------------------------- 
 | 10:00  | Hack Pitches + Project Sorting                 
 | 12:00  | Get Offline, go outside
@@ -41,7 +41,7 @@ Conference starts daily at **10:00am EDT**.
 | 22:30  | Hack in your own time!                          
 
 ## Wednesday September 2 2020
-| Time   | Event                                             
+| Time (EDT)  | Event                                             
 | -------- | ------------------------------------------------- 
 | 10:00  | Hack Check-In: What’s up with your projects?                                  
 | 10:30  | Bayesian Inference Tutorial: Introduction to Bayesian Inference with Linear Regression
@@ -57,7 +57,7 @@ Conference starts daily at **10:00am EDT**.
 | 23:45  | Hack in your own time!
 
 ## Thursday September 3 2020
-| Time   | Event                                             
+| Time (EDT)  | Event                                             
 | -------- | ------------------------------------------------- 
 | 10:00  | Hack Check-In: What’s up with your projects?                              
 | 10:30  | Bayesian Inference Tutorial: Introduction to Advanced Bayesian Modeling with Type Ia Supernovae
@@ -73,7 +73,7 @@ Conference starts daily at **10:00am EDT**.
 | 23:45  | Hack in your own time!           
 
 ## Friday September 4 2020
-| Time   | Event                                             
+| Time (EDT)  | Event                                             
 | -------- | ------------------------------------------------- 
 | 10:00  | Hack Check-In: What’s up with your projects?                            
 | 10:30  | Get Hacking! 
