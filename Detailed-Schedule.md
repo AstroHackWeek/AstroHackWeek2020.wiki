@@ -35,10 +35,8 @@ Conference starts daily at **10:00am EDT**.
 | 12:00  | Get Offline, go outside
 | 12:15  | Coffee Break                                            
 | 12:45  | Get Hacking ! 
-| 16:00  | Hack in your own time!
 | 22:00  | Get Offline, go outside
 | 22:15  | Coffee Break 
-| 22:30  | Hack in your own time!                          
 
 ## Wednesday September 2 2020
 | Time (EDT)  | Event                                             
@@ -49,12 +47,10 @@ Conference starts daily at **10:00am EDT**.
 | 11:45  | Machine Learning Tutorial: Introduction to sklearn
 | 12:45  | Coffee Break                                            
 | 13:15  | Get Hacking !
-| 16:00  | Hack in your own time! 
 | 21:00  | (replay) Bayesian Inference Tutorial: Introduction to Bayesian Inference with Linear Regression
 | 22:00  | Get Offline, go outside
 | 22:15  | (replay) Machine Learning Tutorial: Introduction to sklearn
 | 23:15  | Coffee Break                                          
-| 23:45  | Hack in your own time!
 
 ## Thursday September 3 2020
 | Time (EDT)  | Event                                             
@@ -65,12 +61,10 @@ Conference starts daily at **10:00am EDT**.
 | 11:45  | Machine Learning Tutorial: Introduction to (deep) neural networks
 | 12:45  | Coffee Break                                            
 | 13:15  | Get Hacking ! 
-| 16:00  | Hack in your own time!
 | 21:00  | (replay) Bayesian Inference Tutorial: Introduction to Advanced Bayesian Modeling with Type Ia Supernovae
 | 22:00  | Get Offline, go outside 
 | 22:15  | (replay) Machine Learning Tutorial: Introduction to (deep) neural networks
-| 23:15  | Coffee Break                                             
-| 23:45  | Hack in your own time!           
+| 23:15  | Coffee Break                                                      
 
 ## Friday September 4 2020
 | Time (EDT)  | Event                                             
