@@ -1,6 +1,5 @@
-Are you an expert on a topic that we're not covering in the morning sessions? Would you like a chance to share this expertise with others during our afternoon unconference times? Feel free to list your name and your topic here, as well as what time during the week you'd like to break out. There is nothing else scheduled during the afternoon hack times, so feel free!
+These will happen during the hacking sessions. These are informal discussions/tutorials that will be organized as we go. Do you have knowledge on a topic that we're not covering in the morning sessions? Would you like a chance to share this expertise with others during our unconference times?  Sign up [here](https://docs.google.com/document/d/1aGGeVjBZUM5b4-ascl-QJS__DyqNjknzJHoFA0G6Y6c/edit?usp=sharing) with your name and topic, as well a time you’d like to facilitate. You don’t need to be an expert or have a polished presentation to run a break-out! They’re meant to be information, and from experience tend to be good-natured and a lot of fun. Do you have a request for a topic you’d like to learn more about? Use the same document to propose a break-out. Discuss with other participants in the #breakout-planning channel in Discord.
 
-### Breakout ideas:
 
 
 ### Previous years' breakouts:
