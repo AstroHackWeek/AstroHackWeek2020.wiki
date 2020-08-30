@@ -1,5 +1,7 @@
 Your one stop shop for all your hacking needs.
 
+## [Astro Hack Week Guide](https://docs.google.com/document/d/1rKKa51K8GR0tFM8azf30tO8ImBjQVS2ayJ1wgC6zeu8/edit?usp=sharing)
+
 ## Quick links to google slides
 * [Hack Pitch Slides](https://docs.google.com/presentation/d/19cIYd0KcPY9ZBRK6wnqC9FSDDvICQdFUfFg_yOYGpk8/edit)
 * [Daily Show and Tell Slides](https://docs.google.com/presentation/d/1ZjPnBAOPrUA5AXQf1EhCT0IputdZ5-4NwQ7g9WwbGog/edit?usp=sharing)
